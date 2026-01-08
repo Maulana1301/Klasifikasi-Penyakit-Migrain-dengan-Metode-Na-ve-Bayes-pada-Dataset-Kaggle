@@ -1,1 +1,1 @@
-# Klasifikasi-Penyakit-Migrain-dengan-Metode-Na-ve-Bayes-pada-Dataset-Kaggle
+# Klasifikasi Penyakit Migrain dengan Metode Nave Bayes pada Dataset Kaggle
